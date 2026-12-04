@@ -1,0 +1,51 @@
+body {
+    background-color: #a73e81;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.profile {
+    text-align: center;
+    margin-top: 40px;
+}
+
+h1 {
+    color: blue;
+    font-size: 35px;
+}
+
+img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.about {
+    color: gray;
+    font-size: 18px;
+    margin: 20px;
+}
+
+h2 {
+    color: white;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+    color: white;
+    font-size: 18px;
+}
+
+a {
+    display: block;
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: yellow;
+}
